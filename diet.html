@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Planner - 식단 기록</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="diet">
+    <div class="layout-container">
+        <!-- Desktop Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">BodyPlanner</div>
+            <nav class="flex-1">
+                <a href="index.html" class="nav-item"><i data-lucide="home"></i> 홈</a>
+                <a href="diet.html" class="nav-item active"><i data-lucide="utensils"></i> 식단 기록</a>
+                <a href="workout.html" class="nav-item"><i data-lucide="dumbbell"></i> 운동 관리</a>
+                <a href="activity.html" class="nav-item"><i data-lucide="footprints"></i> 데일리 활동</a>
+                <a href="stats.html" class="nav-item"><i data-lucide="bar-chart-3"></i> 신체 통계</a>
+                <a href="challenge.html" class="nav-item"><i data-lucide="trophy"></i> 7일 챌린지</a>
+                <a href="mypage.html" class="nav-item"><i data-lucide="user"></i> 마이페이지</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="max-w-5xl mx-auto p-6 md:p-10">
+            <header class="mb-10">
+                <h2 class="text-3xl font-bold text-gray-900 tracking-tight">식단 기록</h2>
+                <p class="text-gray-500 font-medium">오늘 무엇을 드셨나요? 영양 성분을 꼼꼼히 기록해보세요.</p>
+            </header>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2 space-y-6">
+                    <form id="diet-form" class="card space-y-4">
+                        <div class="space-y-2">
+                             <label class="text-label">음식 이름</label>
+                             <input name="food" type="text" class="input" placeholder="예: 닭가슴살 샐러드" required>
+                        </div>
+                        <div class="space-y-2">
+                             <label class="text-label">칼로리 (kcal)</label>
+                             <input name="calories" type="number" class="input" placeholder="예: 350" required>
+                        </div>
+                        <button type="submit" class="btn-primary w-full mt-4">식단 추가하기</button>
+                    </form>
+
+                    <div class="card">
+                        <h3 class="font-black text-xl mb-6">식사 목록</h3>
+                        <div id="meal-list" class="space-y-3">
+                            <!-- JS populated -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="card bg-indigo-900 text-white border-none p-10 flex flex-col items-center text-center relative overflow-hidden">
+                        <div class="relative z-10">
+                            <p class="text-indigo-200 text-label mb-3">오늘 총 섭취량</p>
+                            <h3 class="text-5xl font-black"><span id="total-calories">0</span> <small class="text-sm font-normal opacity-50">kcal</small></h3>
+                        </div>
+                        <div class="absolute -right-10 -top-10 w-48 h-48 bg-indigo-500 rounded-full blur-[80px] opacity-20"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <nav class="mobile-nav">
+            <a href="index.html" class="mobile-item"><i data-lucide="home"></i> 홈</a>
+            <a href="diet.html" class="mobile-item active"><i data-lucide="utensils"></i> 식단</a>
+            <a href="workout.html" class="mobile-item"><i data-lucide="dumbbell"></i> 운동</a>
+            <a href="stats.html" class="mobile-item"><i data-lucide="bar-chart-3"></i> 통계</a>
+            <a href="mypage.html" class="mobile-item"><i data-lucide="user"></i> 마이</a>
+        </nav>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Planner - 7일 챌린지</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-page="challenge">
+    <div class="layout-container">
+        <!-- Desktop Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">BodyPlanner</div>
+            <nav class="flex-1">
+                <a href="index.html" class="nav-item"><i data-lucide="home"></i> 홈</a>
+                <a href="diet.html" class="nav-item"><i data-lucide="utensils"></i> 식단 기록</a>
+                <a href="workout.html" class="nav-item"><i data-lucide="dumbbell"></i> 운동 관리</a>
+                <a href="activity.html" class="nav-item"><i data-lucide="footprints"></i> 데일리 활동</a>
+                <a href="stats.html" class="nav-item"><i data-lucide="bar-chart-3"></i> 신체 통계</a>
+                <a href="challenge.html" class="nav-item active"><i data-lucide="trophy"></i> 7일 챌린지</a>
+                <a href="mypage.html" class="nav-item"><i data-lucide="user"></i> 마이페이지</a>
+            </nav>
+        </aside>
+
+        <main class="max-w-5xl mx-auto p-6 md:p-10">
+            <header class="mb-10">
+                <h2 class="text-3xl font-bold text-gray-900 tracking-tight">7일 챌린지</h2>
+                <p class="text-gray-500 font-medium">꾸준함이 몸을 만듭니다. 데일리 미션을 완료해 보세요.</p>
+            </header>
+
+            <div id="challenge-container">
+                 <!-- JS populated -->
+            </div>
+
+            <div class="card bg-gray-900 text-white border-none p-12 text-center relative overflow-hidden mt-10">
+                <div class="relative z-10 space-y-4">
+                    <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="award" size="32" class="text-indigo-400"></i>
+                    </div>
+                    <h4 class="text-2xl font-black">레벨업을 위한 도전</h4>
+                    <p class="opacity-60 text-sm max-w-xs mx-auto">
+                        모든 챌린지를 완료하면 특별한 배지가 수여됩니다. <br>매일 기록을 이어가세요!
+                    </p>
+                </div>
+                <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-indigo-500 rounded-full blur-[100px] opacity-20"></div>
+            </div>
+        </main>
+
+        <nav class="mobile-nav">
+            <a href="index.html" class="mobile-item"><i data-lucide="home"></i> 홈</a>
+            <a href="diet.html" class="mobile-item"><i data-lucide="utensils"></i> 식단</a>
+            <a href="workout.html" class="mobile-item"><i data-lucide="dumbbell"></i> 운동</a>
+            <a href="stats.html" class="mobile-item"><i data-lucide="bar-chart-3"></i> 통계</a>
+            <a href="mypage.html" class="mobile-item"><i data-lucide="user"></i> 마이</a>
+        </nav>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
